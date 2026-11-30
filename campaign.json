@@ -1,10 +1,10 @@
 {
-  "builders": 0,
-  "builderGoal": 5000,
-  "giving": 0,
-  "givingGoal": 75000,
-  "match": 0,
+  "builders": 500,
+  "builderGoal": 2000,
+  "giving": 25000,
+  "givingGoal": 100000,
+  "match": 15000,
   "matchGoal": 75000,
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "donationUrl": "https://www.hope-toledo.org/donate"
 }
