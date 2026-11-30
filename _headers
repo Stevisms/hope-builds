@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: frame-ancestors 'self' https://www.hope-toledo.org https://hope-toledo.org
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/campaign.json
+  Cache-Control: no-store, max-age=0
