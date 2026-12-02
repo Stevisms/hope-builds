@@ -1,6 +1,6 @@
 {
   "builders": 48,
-  "builderGoal": 2000,
+  "builderGoal": 1000,
   "giving": 13759,
   "givingGoal": 75000,
   "match": 13759,
