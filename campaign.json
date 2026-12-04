@@ -1,10 +1,10 @@
 {
-  "builders": 48,
+  "builders": 63,
   "builderGoal": 500,
-  "giving": 13759,
+  "giving": 15,823.78,
   "givingGoal": 75000,
-  "match": 13759,
+  "match": 15,823.78,
   "matchGoal": 75000,
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "donationUrl": "https://www.hope-toledo.org/donate"
 }
